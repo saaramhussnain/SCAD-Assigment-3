@@ -1,7 +1,4 @@
-# SCAD Assignment 3 – Q3 (LibSeat) and Q4 (CampusEats)
-
-
-AI tool used: Claude Sonnet 5.5 (claude.ai). The prompts are in the assignment report.
+# Q3 (LibSeat) and Q4 (CampusEats)
 
 ```
 .
